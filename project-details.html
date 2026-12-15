@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project modules, features, and technical overview by Waillian Chit." />
+  <meta name="theme-color" content="#f5f4ef" />
+  <title>Project Details — Waillian Chit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="project-detail-page">
+  <div class="global-background" aria-hidden="true">
+    <div class="global-bg-grid"></div>
+    <div class="global-bg-glow"></div>
+  </div>
+
+  <header class="site-header detail-site-header">
+    <a class="logo" href="index.html#home">Waillian<span>.</span>Chit</a>
+    <div class="detail-header-right">
+      <a class="detail-back-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to Projects</a>
+      <span class="detail-index" id="detail-index">01 / 03</span>
+    </div>
+  </header>
+
+  <main class="pd-main" id="project-detail">
+    <section class="pd-hero">
+      <div class="hero-three-scene" id="hero-three-scene" aria-hidden="true"></div>
+      <div class="pd-hero-copy">
+        <p class="pd-eyebrow" id="detail-category">PERSONAL PROJECT</p>
+        <h1 id="detail-title">Project Details</h1>
+        <p class="pd-value" id="detail-summary"></p>
+        <div class="pd-badges" id="detail-platforms"></div>
+        <div class="pd-actions" id="detail-actions"></div>
+      </div>
+      <div class="pd-hero-visual">
+        <div class="pd-hero-image-frame">
+          <img id="detail-thumbnail" src="" alt="" fetchpriority="high" />
+          <span class="pd-hero-logo" id="detail-logo-wrap"><img id="detail-logo" src="" alt="" /></span>
+        </div>
+        <p class="pd-image-caption" id="detail-image-caption"></p>
+      </div>
+    </section>
+
+    <section class="pd-overview" aria-labelledby="overview-heading">
+      <div class="pd-problem-solution">
+        <p class="pd-eyebrow">OVERVIEW</p>
+        <h2 id="overview-heading">The problem and the approach</h2>
+        <div class="pd-summary-pair">
+          <article><h3>Problem</h3><p id="detail-problem"></p></article>
+          <article><h3>Solution</h3><p id="detail-solution"></p></article>
+        </div>
+      </div>
+      <aside class="pd-meta-card" aria-label="Project role and technical details">
+        <div class="pd-meta-item"><span>MY ROLE</span><strong id="detail-role"></strong></div>
+        <div class="pd-meta-item"><span>TIMELINE</span><strong id="detail-timeline"></strong></div>
+        <div class="pd-meta-item"><span>RESPONSIBILITIES</span><div id="detail-responsibilities" class="pd-responsibilities"></div></div>
+        <div class="pd-meta-item"><span>CORE TECH STACK</span><div id="detail-stack" class="project-tags"></div></div>
+      </aside>
+    </section>
+
+    <section class="pd-feature-section" aria-labelledby="features-heading">
+      <div class="pd-feature-heading">
+        <div><p class="pd-eyebrow">PRODUCT WALKTHROUGH</p><h2 id="features-heading">Modules &amp; features</h2></div>
+        <p>Sample module and feature notes are provided where project specifics were not included.</p>
+      </div>
+      <div class="pd-module-tabs" id="project-modules" role="tablist" aria-label="Filter project modules"></div>
+      <p class="pd-result-count" id="feature-count" aria-live="polite"></p>
+      <div class="pd-feature-list" id="project-features" aria-live="polite"></div>
+    </section>
+
+    <section class="pd-engineering" aria-labelledby="engineering-heading">
+      <p class="pd-eyebrow">BUILD NOTES</p>
+      <h2 id="engineering-heading">Engineering highlights</h2>
+      <div class="pd-highlight-grid" id="engineering-highlights"></div>
+    </section>
+
+    <nav class="pd-project-nav" aria-label="Browse other projects">
+      <a class="pd-project-nav-card" id="previous-project" href="index.html#projects">
+        <span>← PREVIOUS PROJECT</span><strong id="previous-project-title">All Projects</strong>
+      </a>
+      <a class="pd-project-nav-card pd-project-next" id="next-project" href="index.html#projects">
+        <span>NEXT PROJECT →</span><strong id="next-project-title">All Projects</strong>
+      </a>
+    </nav>
+
+    <p class="pd-not-found" id="detail-not-found" hidden>That project isn’t available. <a href="index.html#projects">Return to all projects.</a></p>
+  </main>
+
+  <dialog class="pd-lightbox" id="project-lightbox" aria-label="Expanded project preview">
+    <button class="pd-lightbox-close" type="button" aria-label="Close enlarged preview">×</button>
+    <img id="lightbox-image" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+  <footer class="site-footer">
+    <a class="footer-logo" href="index.html#home">Waillian<span>.</span>Chit</a>
+    <p>Software Developer · Technical Coordinator</p>
+    <span>© 2026 Waillian Chit</span>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@1.91.0"></script>
+  <script src="script.js"></script>
+</body>
+</html>

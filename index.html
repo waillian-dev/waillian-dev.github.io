@@ -3,16 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal portfolio — Software Developer & Technical Project Coordinator." />
+  <meta name="description" content="Waillian Chit is a software developer and technical project coordinator who builds practical products and helps teams deliver them with clarity." />
   <title>Waillian Chit — Software Developer & Technical Coordinator</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Global Background -->
+  <div class="global-background" aria-hidden="true">
+    <div class="global-bg-grid"></div>
+    <div class="global-bg-glow"></div>
+  </div>
+
   <header class="site-header">
     <a class="logo" href="#home">Waillian<span>.</span>Chit</a>
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
+      <a href="#tech-stack">Stack</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -21,31 +29,33 @@
 
   <main>
     <section id="home" class="hero" data-motion="hero">
+      <div class="hero-three-scene" id="hero-three-scene" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow">SOFTWARE • DELIVERY • COORDINATION</p>
-        <h1>I build software<br /><em>and make delivery happen.</em></h1>
+        <h1>I build software<br /><em>and make <br> delivery happen.</em></h1>
         <p class="hero-text">
-          I'm a Software Developer and Technical Project Coordinator who connects
-          engineering, people, and business goals to turn ideas into reliable products.
+          I’m a software developer and technical project coordinator. I build useful
+          applications and help the people behind them stay clear on priorities,
+          progress, and what it takes to ship.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">View My Work <span>↗</span></a>
           <a class="btn btn-secondary" href="#contact">Let's Work Together</a>
         </div>
         <div class="hero-meta">
-          <span>Full-Stack Development</span>
-          <span>Agile / Scrum</span>
-          <span>QA & Delivery</span>
+          <span>Web & Mobile Development</span>
+          <span>Project Coordination</span>
+          <span>Quality & Release Readiness</span>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="portrait-frame">
-          <img src="assets/profile.jpg" alt="Professional portrait" />
+          <img src="assets/profile.jpg" alt="Waillian Chit, software developer and technical project coordinator" />
         </div>
         <div class="floating-card">
           <span class="dot"></span>
-          <div><strong>Developer × Coordinator</strong><small>Technology with a delivery mindset</small></div>
+          <div><strong>Developer × Coordinator</strong><small>Build thoughtfully. Deliver clearly.</small></div>
         </div>
       </div>
     </section>
@@ -56,22 +66,25 @@
         <h2>Technical enough<br /><em>to build it.</em><br />Strategic enough to ship it.</h2>
         <div class="about-copy">
           <p>
-            I started from the technical side—writing code, building applications,
-            solving bugs, and understanding how software works beneath the surface.
-            That engineering foundation shaped the way I approach project coordination.
+            My work sits between building software and coordinating its delivery. I began
+            on the technical side, writing code, building applications, and working
+            through the details behind a feature. That experience still shapes how I plan
+            and communicate a project.
           </p>
           <p>
-            Because I understand development firsthand, I can communicate with engineers
-            in technical terms while translating complex requirements into clear information
-            for stakeholders and business teams. I understand that successful delivery is
-            more than getting features into production: it means managing priorities,
-            identifying risks early, removing blockers, and keeping everyone aligned.
+            I can discuss implementation with engineers and make complex requirements
+            easier to act on for stakeholders and business teams. I help teams clarify
+            priorities, surface risks, work through blockers, and keep delivery moving
+            toward the intended outcome.
           </p>
           <p>
-            My coordination experience has also made me a more business-minded developer.
-            I think beyond the code: why are we building this, who will use it, what problem
-            does it solve, and what could prevent successful delivery?
+            Coordination has also made me a more thoughtful developer. Before choosing
+            how to build, I ask who the product serves, what problem it solves, and what
+            constraints could affect a useful release.
           </p>
+          <a class="about-resume-link" href="mailto:waillianchit.dev@gmail.com?subject=Resume%20request" aria-label="Request Waillian Chit's resume">
+            Request Resume <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
@@ -80,7 +93,7 @@
       <div class="section-label">02 / CAPABILITIES</div>
       <div class="section-heading">
         <h2>Two sides.<br /><em>One mindset.</em></h2>
-        <p>I work comfortably across implementation and delivery, helping teams move from requirements to release.</p>
+        <p>I connect hands-on development with the planning and communication that help a team move from a clear requirement to a considered release.</p>
       </div>
 
       <div class="skills-grid">
@@ -88,9 +101,11 @@
           <span class="card-number">01</span>
           <h3>Technical & Development</h3>
           <div class="skill-list">
-            <span>React</span><span>React Native</span><span>JavaScript</span><span>TypeScript</span>
-            <span>Node.js</span><span>PHP / Laravel</span><span>REST APIs</span><span>MySQL</span>
-            <span>MongoDB</span><span>Supabase</span><span>Git / GitHub</span><span>QA & Testing</span>
+            <span>React</span><span>React Native</span><span>Android</span><span>iOS</span><span>Kotlin</span><span>Swift</span>
+            <span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>PHP / Laravel</span>
+            <span>REST APIs</span><span>Postman</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span>
+            <span>Mongoose</span><span>Supabase</span><span>Git / GitHub</span><span>Cloudflare</span><span>Vercel</span>
+            <span>Render</span><span>QA & Testing</span>
           </div>
         </article>
 
@@ -98,7 +113,8 @@
           <span class="card-number">02</span>
           <h3>Coordination & Management</h3>
           <div class="skill-list">
-            <span>Agile / Scrum</span><span>Jira</span><span>Sprint Planning</span><span>Backlog Management</span>
+            <span>Microsoft Office</span><span>Google Workspace</span><span>Slack</span><span>Notion</span>
+            <span>Sprint Planning</span><span>Backlog Management</span>
             <span>Stakeholder Communication</span><span>Risk Management</span><span>Dependency Tracking</span>
             <span>QA Coordination</span><span>Release Coordination</span><span>Technical Documentation</span>
           </div>
@@ -106,70 +122,186 @@
       </div>
     </section>
 
-    <section id="projects" class="section projects">
-      <div class="section-label">03 / SELECTED WORK</div>
+    <section id="tech-stack" class="section tech-stack-section">
+      <div class="section-label">03 / TECH STACK</div>
       <div class="section-heading">
-        <h2>Projects that combine<br /><em>code + coordination.</em></h2>
-        <p>A case-study format designed to show not only what was built, but how it was delivered.</p>
+        <h2>Tools I use<br /><em>to build and ship.</em></h2>
+        <p>Pick up a card and toss it around. The stack includes the technologies and tools I work with.</p>
+      </div>
+      <div class="tech-stack-board" id="tech-stack-board" aria-label="Interactive technology stack. Drag and toss cards to move them.">
+        <button class="stack-badge stack-badge-accent" type="button" aria-label="React. Drag or use arrow keys to move this card."><i data-lucide="atom" aria-hidden="true"></i>React</button>
+        <button class="stack-badge" type="button" aria-label="React Native. Drag or use arrow keys to move this card."><i data-lucide="smartphone" aria-hidden="true"></i>React Native</button>
+        <button class="stack-badge" type="button" aria-label="Android. Drag or use arrow keys to move this card."><i data-lucide="smartphone" aria-hidden="true"></i>Android</button>
+        <button class="stack-badge" type="button" aria-label="iOS. Drag or use arrow keys to move this card."><i data-lucide="smartphone" aria-hidden="true"></i>iOS</button>
+        <button class="stack-badge" type="button" aria-label="Kotlin. Drag or use arrow keys to move this card."><i data-lucide="code-2" aria-hidden="true"></i>Kotlin</button>
+        <button class="stack-badge" type="button" aria-label="Swift. Drag or use arrow keys to move this card."><i data-lucide="code-2" aria-hidden="true"></i>Swift</button>
+        <button class="stack-badge" type="button" aria-label="JavaScript. Drag or use arrow keys to move this card."><i data-lucide="braces" aria-hidden="true"></i>JavaScript</button>
+        <button class="stack-badge stack-badge-accent" type="button" aria-label="TypeScript. Drag or use arrow keys to move this card."><i data-lucide="file-code" aria-hidden="true"></i>TypeScript</button>
+        <button class="stack-badge" type="button" aria-label="Node.js. Drag or use arrow keys to move this card."><i data-lucide="server" aria-hidden="true"></i>Node.js</button>
+        <button class="stack-badge" type="button" aria-label="Express. Drag or use arrow keys to move this card."><i data-lucide="route" aria-hidden="true"></i>Express</button>
+        <button class="stack-badge" type="button" aria-label="PHP and Laravel. Drag or use arrow keys to move this card."><i data-lucide="layers" aria-hidden="true"></i>PHP / Laravel</button>
+        <button class="stack-badge" type="button" aria-label="REST APIs. Drag or use arrow keys to move this card."><i data-lucide="workflow" aria-hidden="true"></i>REST APIs</button>
+        <button class="stack-badge" type="button" aria-label="Postman. Drag or use arrow keys to move this card."><i data-lucide="send" aria-hidden="true"></i>Postman</button>
+        <button class="stack-badge" type="button" aria-label="MySQL. Drag or use arrow keys to move this card."><i data-lucide="database" aria-hidden="true"></i>MySQL</button>
+        <button class="stack-badge" type="button" aria-label="PostgreSQL. Drag or use arrow keys to move this card."><i data-lucide="database" aria-hidden="true"></i>PostgreSQL</button>
+        <button class="stack-badge" type="button" aria-label="MongoDB. Drag or use arrow keys to move this card."><i data-lucide="database" aria-hidden="true"></i>MongoDB</button>
+        <button class="stack-badge" type="button" aria-label="Mongoose. Drag or use arrow keys to move this card."><i data-lucide="database" aria-hidden="true"></i>Mongoose</button>
+        <button class="stack-badge" type="button" aria-label="Supabase. Drag or use arrow keys to move this card."><i data-lucide="cloud" aria-hidden="true"></i>Supabase</button>
+        <button class="stack-badge" type="button" aria-label="Git and GitHub. Drag or use arrow keys to move this card."><i data-lucide="git-branch" aria-hidden="true"></i>Git / GitHub</button>
+        <button class="stack-badge" type="button" aria-label="Cloudflare. Drag or use arrow keys to move this card."><i data-lucide="cloud-cog" aria-hidden="true"></i>Cloudflare</button>
+        <button class="stack-badge" type="button" aria-label="Vercel. Drag or use arrow keys to move this card."><i data-lucide="triangle" aria-hidden="true"></i>Vercel</button>
+        <button class="stack-badge" type="button" aria-label="Render. Drag or use arrow keys to move this card."><i data-lucide="cloud" aria-hidden="true"></i>Render</button>
+      </div>
+      <p class="stack-instruction">DRAG · TOSS · EXPLORE</p>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="section-label">04 / PROFESSIONAL EXPERIENCE</div>
+      <div class="section-heading">
+        <h2>Professional<br /><em>Experience.</em></h2>
+        <p>Experience across payment operations, business analysis, software quality, and application development support.</p>
       </div>
 
       <div class="project-list">
         <article class="project">
           <div class="project-index">01</div>
+          <div class="experience-period">OPERATIONS</div>
           <div class="project-content">
-            <p class="project-type">MOBILE • WEB • LOGISTICS</p>
-            <h3>Ride & Delivery Platform</h3>
-            <p>Designed and developed application workflows connecting customers, drivers, operations, and administration.</p>
-            <div class="project-tags"><span>React Native</span><span>Laravel</span><span>MySQL</span><span>Maps / APIs</span></div>
+            <p class="project-type">PAYMENT SERVICES • KYC</p>
+            <h3>Operations Staff</h3>
+            <p class="experience-company"><strong>MiBS</strong> <span>· KYC Department</span></p>
+            <p>Supported operational processes and customer verification workflows within the KYC function of a payment services company.</p>
+            <div class="project-tags"><span>KYC Operations</span><span>Process Support</span><span>Payment Services</span></div>
           </div>
-          <div class="project-result"><small>ROLE</small><strong>Developer + Technical Coordinator</strong><span>Architecture · Feature Delivery · QA · Operations</span></div>
+          <div class="project-result"><small>FOCUS</small><strong>Customer verification</strong><span>KYC · Operational processes · Payment services</span></div>
         </article>
 
         <article class="project">
           <div class="project-index">02</div>
+          <div class="experience-period">BUSINESS ANALYSIS</div>
           <div class="project-content">
-            <p class="project-type">BUSINESS • WEB APP</p>
-            <h3>Business Management Platform</h3>
-            <p>Built a structured web platform for managing operational workflows, data, reporting, and day-to-day business activities.</p>
-            <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>REST API</span></div>
+            <p class="project-type">SYSTEMS • REQUIREMENTS</p>
+            <h3>IT Business Analyst</h3>
+            <p>Helped clarify business and technical requirements and organize system workflows so project expectations were easier to understand and communicate.</p>
+            <div class="project-tags"><span>Requirements Analysis</span><span>Business Workflows</span><span>Documentation</span></div>
           </div>
-          <div class="project-result"><small>FOCUS</small><strong>From requirements to release</strong><span>Planning · Development · Testing · Delivery</span></div>
+          <div class="project-result"><small>FOCUS</small><strong>Clear requirements</strong><span>Business needs · System workflows · Documentation</span></div>
         </article>
 
         <article class="project">
           <div class="project-index">03</div>
+          <div class="experience-period">QUALITY</div>
           <div class="project-content">
-            <p class="project-type">PRODUCT • QA • DELIVERY</p>
-            <h3>Product & Release Coordination</h3>
-            <p>Coordinated feature development, testing, defect verification, regression cycles, and release readiness across teams.</p>
-            <div class="project-tags"><span>Agile / Scrum</span><span>Jira</span><span>QA</span><span>Release</span></div>
+            <p class="project-type">SOFTWARE • TESTING</p>
+            <h3>Software QA</h3>
+            <p>Contributed to software quality through testing, issue identification, defect communication, and verification of expected application behavior.</p>
+            <div class="project-tags"><span>Software Testing</span><span>Bug Reporting</span><span>Quality Assurance</span></div>
           </div>
-          <div class="project-result"><small>IMPACT</small><strong>Clearer, smoother delivery</strong><span>Risk Tracking · Blockers · Stakeholders</span></div>
+          <div class="project-result"><small>FOCUS</small><strong>Product quality</strong><span>Testing · Defect reporting · Verification</span></div>
         </article>
+
+        <article class="project">
+          <div class="project-index">04</div>
+          <div class="experience-period">DEVELOPMENT</div>
+          <div class="project-content">
+            <p class="project-type">APPLICATIONS • COORDINATION</p>
+            <h3>App Development &amp; Assistant Coordinator</h3>
+            <p>Supported application development and helped coordinate communication and follow-up between technical work and project requirements.</p>
+            <div class="project-tags"><span>App Development Support</span><span>Team Coordination</span><span>Task Follow-up</span></div>
+          </div>
+          <div class="project-result"><small>FOCUS</small><strong>Development support</strong><span>Application work · Coordination · Follow-up</span></div>
+        </article>
+      </div>
+      <p class="experience-note">Employer names and role dates can be added when confirmed.</p>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-label">05 / PROJECTS</div>
+      <div class="section-heading">
+        <h2>Selected work.<br /><em>Made with purpose.</em></h2>
+        <p>Professional coordination and management, alongside hands-on technical projects.</p>
+      </div>
+
+      <div class="project-tabs" role="tablist" aria-label="Project categories">
+        <button class="project-tab is-active" id="tab-work" type="button" role="tab" aria-selected="true" aria-controls="panel-work">Work Projects <small>Coordination &amp; Management</small></button>
+        <button class="project-tab" id="tab-personal" type="button" role="tab" aria-selected="false" aria-controls="panel-personal" tabindex="-1">Personal Projects <small>Technical &amp; Development</small></button>
+      </div>
+
+      <div class="project-panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work">
+        <article class="work-profile">
+          <div class="work-profile-mark"><img src="assets/logo/mibs.png" alt="MiBS logo" /></div>
+          <div class="work-profile-copy">
+            <p class="project-type">COMPANY &amp; PRODUCT PROFILE · PAYMENT SERVICES</p>
+            <h3>MiBS</h3>
+            <p class="work-profile-subtitle">KYC Operations (Wave Money)</p>
+            <p>Professional experience supporting customer verification and operational workflows in a payment services environment.</p>
+            <div class="project-tags"><span>KYC Operations</span><span>Customer Verification</span><span>Process Support</span></div>
+          </div>
+          <div class="work-profile-focus"><small>PAYMENT SERVICES</small><strong>KYC operations</strong><p>Customer verification · Process support</p></div>
+        </article>
+        <article class="work-profile">
+          <div class="work-profile-mark"><img src="assets/logo/loyar_logo.png" alt="Loyar Myanmar logo" /></div>
+          <div class="work-profile-copy">
+            <p class="project-type">COMPANY PROFILE · BUSINESS &amp; SOFTWARE</p>
+            <h3>Loyar Myanmar</h3>
+            <p class="work-profile-subtitle">Business Analysis · Quality Assurance · App Development &amp; Assistant Coordinator</p>
+            <p>Experience spanning requirements and workflow analysis, software quality assurance, application development support, and assistant coordination.</p>
+            <div class="project-tags"><span>Business Analysis</span><span>Quality Assurance</span><span>App Development</span><span>Assistant Coordination</span></div>
+          </div>
+          <div class="work-profile-focus"><small>COORDINATION &amp; MANAGEMENT</small><strong>Analysis through application delivery</strong><p>Requirements · Testing · Development support · Team coordination</p></div>
+        </article>
+      </div>
+
+      <div class="project-panel" id="panel-personal" role="tabpanel" aria-labelledby="tab-personal" hidden>
+        <p class="project-panel-note">Personal projects · technical builds and development demos</p>
+        <div class="portfolio-project-list">
+          <article class="portfolio-project">
+            <a class="portfolio-project-media" href="project-details.html?project=ride-delivery" target="_blank" rel="noopener" aria-label="View details for RydeX Ride Hailing Platform"><img src="assets/project_thumbnails/ride_hailing_app.png" alt="RydeX passenger, driver, and admin portal preview" loading="lazy" decoding="async" /><span class="project-brand-logo"><img src="assets/logo/rydex_logo.png" alt="" loading="lazy" decoding="async" /></span><span class="portfolio-project-overlay"><span class="portfolio-project-type">MOBILE · WEB · LOGISTICS</span><strong>RydeX Ride Hailing Platform</strong><span class="portfolio-project-arrow" aria-hidden="true">↗</span></span></a>
+            <!-- <div class="portfolio-project-copy"><p>Ride booking and delivery experiences across passenger, driver, web, and admin tools.</p><div class="project-tags"><span>React Native</span><span>Laravel</span><span>MySQL</span><span>Maps / APIs</span></div><a class="project-view-link" href="project-details.html?project=ride-delivery" target="_blank" rel="noopener">View Details <span>↗</span></a></div> -->
+          </article>
+          <article class="portfolio-project">
+            <a class="portfolio-project-media" href="project-details.html?project=pait-kaar" target="_blank" rel="noopener" aria-label="View details for Pait-Kaar Streaming Platform"><img src="assets/project_thumbnails/movie_steaming_app.png" alt="Pait-Kaar movie streaming app and admin portal preview" loading="lazy" decoding="async" /><span class="project-brand-logo paitkaar-brand"><img src="assets/logo/paitkaar-logo.png" alt="" loading="lazy" decoding="async" /></span><span class="portfolio-project-overlay"><span class="portfolio-project-type">WEB · MOBILE · STREAMING</span><strong>Pait-Kaar Streaming Platform</strong><span class="portfolio-project-arrow" aria-hidden="true">↗</span></span></a>
+            <!-- <div class="portfolio-project-copy"><p>A movie streaming experience with viewer apps and an administration portal for managing content.</p><div class="project-tags"><span>Streaming</span><span>Viewer App</span><span>Admin Portal</span><span>Content Management</span></div><p class="stack-pending">Tech stack details to be added</p><a class="project-view-link" href="project-details.html?project=pait-kaar" target="_blank" rel="noopener">View Details <span>↗</span></a></div> -->
+          </article>
+          <article class="portfolio-project">
+            <a class="portfolio-project-media" href="project-details.html?project=sagar-messenger" target="_blank" rel="noopener" aria-label="View details for Sagar Messenger"><img src="assets/project_thumbnails/chat_app.png" alt="Sagar Messenger screens for chats, groups, channels, and profile" loading="lazy" decoding="async" /><span class="project-brand-logo"><img src="assets/logo/sagar_logo.png" alt="" loading="lazy" decoding="async" /></span><span class="portfolio-project-overlay"><span class="portfolio-project-type">MOBILE · MESSAGING</span><strong>Sagar Messenger</strong><span class="portfolio-project-arrow" aria-hidden="true">↗</span></span></a>
+            <!-- <div class="portfolio-project-copy"><p>A messaging app preview featuring chats, groups, channels, stories, and profile settings.</p><div class="project-tags"><span>Messaging</span><span>Groups</span><span>Channels</span><span>Stories</span></div><p class="stack-pending">Tech stack details to be added</p><a class="project-view-link" href="project-details.html?project=sagar-messenger" target="_blank" rel="noopener">View Details <span>↗</span></a></div> -->
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="section process">
-      <div class="section-label">04 / HOW I WORK</div>
+      <div class="section-label">06 / HOW I WORK</div>
       <div class="process-grid">
-        <div><span>01</span><h3>Understand</h3><p>Clarify the business problem, user needs, scope, and technical constraints.</p></div>
-        <div><span>02</span><h3>Plan</h3><p>Turn requirements into priorities, tasks, milestones, dependencies, and a realistic delivery path.</p></div>
-        <div><span>03</span><h3>Build</h3><p>Develop practical, maintainable solutions while staying aligned with the agreed outcome.</p></div>
-        <div><span>04</span><h3>Deliver</h3><p>Coordinate QA, resolve blockers, communicate progress, and support release readiness.</p></div>
+        <div><span>01</span><h3>Understand</h3><p>Get clear on the user, the problem, the scope, and the technical constraints.</p></div>
+        <div><span>02</span><h3>Plan</h3><p>Set priorities, map dependencies, and agree on practical milestones with the team.</p></div>
+        <div><span>03</span><h3>Build</h3><p>Develop maintainable features with the intended user and outcome in view.</p></div>
+        <div><span>04</span><h3>Deliver</h3><p>Coordinate testing, follow up on blockers, and prepare the team for release.</p></div>
       </div>
     </section>
 
     <section id="contact" class="contact">
-      <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-      <h2>Let's turn the idea<br /><em>into something real.</em></h2>
-      <a class="contact-link" href="mailto:waillianchit.dev@gmail.com">waillianchit.dev@gmail.com <span>↗</span></a>
-      <div class="contact-bottom">
-        <span>Software Developer / Technical Coordinator</span>
-        <span>© 2026 Waillian</span>
+      <div class="contact-main">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let’s work<br /><em>together.</em></h2>
+        <a class="contact-link" href="mailto:waillianchit.dev@gmail.com"><i data-lucide="mail" aria-hidden="true"></i>waillianchit.dev@gmail.com <span>↗</span></a>
+      </div>
+      <div class="contact-details">
+        <div><h3>FOCUS</h3><p>Software Development<br />Technical Project Coordination</p></div>
+        <div><h3>STACK</h3><p>React · Kotlin · Swift<br />Laravel · Node.js · SQL</p></div>
+        <a class="back-to-top" href="#home" aria-label="Back to top"><i data-lucide="arrow-up" aria-hidden="true"></i></a>
       </div>
     </section>
   </main>
 
+  <footer class="site-footer">
+    <a class="footer-logo" href="#home">Waillian<span>.</span>Chit</a>
+    <p>Software Developer · Technical Coordinator</p>
+    <span>© <span id="copyright-year">2026</span> Waillian Chit</span>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@1.91.0"></script>
   <script src="script.js"></script>
 </body>
 </html>
